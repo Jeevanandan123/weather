@@ -73,6 +73,13 @@ When you want to forcefully reload, for example to reset the state of your app, 
 - **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
 - **iOS**: Press <kbd>R</kbd> in iOS Simulator.
 
+
+Project screeshots & APK file
+
+- `src/screenShots/home.jpeg`, `locationAccess.jpeg`, `settings.jpeg` .  
+- The Google Drive APK link (`https://drive.google.com/your-apk-link-here`) 
+
+
 ## Congratulations! :tada:
 
 You've successfully run and modified your React Native App. :partying_face:
